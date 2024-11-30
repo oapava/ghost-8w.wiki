@@ -1,1 +1,7 @@
-Welcome to the ghost-8w wiki!
+# Proyecto de automatización Ghost | Grupo 13
+
+A continuación se encuentran las principales secciones de la Wiki:
+
+- [Estrategia de Pruebas](https://docs.google.com/document/d/1mdSErYYl_UMSXGWl3yyuLmTVtBxVONOz/edit)
+- [Inventario de Pruebas Manuales](https://docs.google.com/spreadsheets/d/19oK3X4Tu3rsPe8DAZA3fOrPD6xT7uA23/edit?gid=1052205586#gid=1052205586)
+- Pros y contras de las herramientas utilizadas
