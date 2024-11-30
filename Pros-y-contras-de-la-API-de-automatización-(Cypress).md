@@ -3,11 +3,9 @@
 |Fácil instalación.|
 |Visualización en tiempo real.|
 |Documentación y comunidad.|
-|Compatibilidad de navegadores.|
 |Automatización avanzada.|
 |Capturas automáticas.|
-|Velocidad en pruebas aisladas.|
-|Reportes claros.|
+|Integración con técnicas de generación de datos|
 
 |Contras de Cypress:|
 |--------|
