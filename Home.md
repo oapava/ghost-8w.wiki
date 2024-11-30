@@ -1,4 +1,4 @@
-# Proyecto de automatización Ghost | Grupo 13
+# Proyecto de automatización Ghost | Grupo 14
 
 A continuación se encuentran las principales secciones de la Wiki:
 
