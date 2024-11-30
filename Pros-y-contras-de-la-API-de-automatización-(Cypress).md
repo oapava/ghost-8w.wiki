@@ -1,18 +1,17 @@
-## Pros
-* Rápida instalación, no requiere dependencias adicionales.
-* Visualización en tiempo real de las pruebas, fácil depuración.
-* Amplia documentación y comunidad activa.
-* Compatible con Chrome, Firefox y Edge, garantizando cobertura de navegador.
-* Permite automatizar flujos complejos y simular eventos avanzados de usuario.
-* Toma capturas de pantalla automáticamente, facilitando el análisis.
-* Rápido en pruebas aisladas.
-* Genera reportes fáciles de interpretar, con integración con CI/CD.
+## Pros de Cypress:
+* Fácil instalación.
+* Visualización en tiempo real.
+* Documentación y comunidad.
+* Compatibilidad de navegadores.
+* Automatización avanzada.
+* Capturas automáticas.
+* Velocidad en pruebas aisladas.
+* Reportes claros.
 
-## Contras
-* La interfaz puede volverse difícil de manejar en proyectos con muchos escenarios de pruebas.
-* Las pruebas pueden volverse lentas si son demasiado complejas.
-* Si se tomas muchas capturas de pantalla, se puede volver difícil de gestionar
-* Las pruebas pueden volverse lentas cuando se ejecutan secuencialmente.
-* No soporta pruebas nativas en dispositivos móviles.
-* Es limitado para JavaScript
-* Poca flexibilidad en la personalización del reporte.
+## Contras de Cypress:
+* Interfaz limitada en proyectos grandes.
+* Lentitud en pruebas complejas.
+* Gestión de capturas.
+* Sin soporte móvil nativo.
+* Limitado a JavaScript.
+* Reportes poco personalizables.
