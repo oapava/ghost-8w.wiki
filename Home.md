@@ -8,3 +8,4 @@ A continuación se encuentran las principales secciones de la Wiki:
 - [Pros y Contras de las herramientas VRT](https://github.com/oapava/ghost-8w/wiki/Pros-y-contras-de-la-API-de-automatizaci%C3%B3n-(Resemble.js))
 - [Limitaciones, Sobrecostos, Ventajas y Desventajas Semana 1 de ejecución](https://docs.google.com/document/d/1fiTpWaWAoHX0cAQHdq9HD-f_xEa34iFuWSLfoKlxqQc/edit?tab=t.0)
 - [Retrospectiva](https://github.com/oapava/ghost-8w/wiki/Retrospectiva)
+- [Video de la semana](Video-Semana-8)
